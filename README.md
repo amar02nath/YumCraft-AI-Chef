@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# YumCraft: AI Recipe Architect 🍳
 
-# Run and deploy your AI Studio app
+YumCraft is a modern web application that transforms your kitchen ingredients into culinary masterpieces using advanced AI. Simply type in the key ingredients you have on hand, and YumCraft will design creative, professional recipes tailored to your inventory.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/870ce594-358b-4436-a4a8-8b3c8bfc3151
+- **Smart Ingredient Search**: Real-time suggestions as you type, making it easy to build your "kitchen list."
+- **AI-Powered Culinary Logic**: The AI understands flavor profiles and assumes you have basic pantry staples (salt, pepper, oil, etc.), so you only need to focus on the main ingredients.
+- **Detailed Recipe Cards**: Get complete instructions, prep/cook times, serving sizes, and difficulty levels for every creation.
+- **Elegant, Minimalist UI**: A clean, "warm organic" design that makes cooking feel like a premium experience.
+- **Mobile Responsive**: Access your recipes on your phone while you're at the stove.
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend**: React 19
+- **Styling**: Tailwind CSS 4
+- **Animations**: Motion (formerly Framer Motion)
+- **Icons**: Lucide React
+- **AI Integration**: Generative AI API
+- **Build Tool**: Vite
 
+## 🚀 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js (v18 or higher)
+- An API Key for the AI service
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/yumcraft.git
+   cd yumcraft
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up your environment variables:
+   Create a `.env` file in the root directory and add your API key:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open your browser and navigate to `http://localhost:3000`.
+
+## 📖 How to Use
+
+1. **Add Ingredients**: Use the search bar to add the main items you want to cook with (e.g., "Chicken", "Spinach", "Cream").
+2. **Generate**: Click the "Generate Recipes" button.
+3. **Explore**: Browse the AI-crafted menu. Click on any recipe to see the full ingredients list and step-by-step instructions.
+
+## 📝 License
+
+This project is licensed under the Apache-2.0 License.
